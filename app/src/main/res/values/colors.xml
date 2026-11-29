@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+    <color name="deep_blue">#0F172A</color>
+    <color name="queen_blue">#1D4ED8</color>
+    <color name="bright_blue">#3B82F6</color>
+    <color name="ice_blue">#F1F5F9</color>
+    <color name="tint_blue">#DBEAFE</color>
+
+    <color name="screen_white">#F8FAFC</color>
+    <color name="title">#0F172A</color>
+    <color name="sup">#64748B</color>
+
+    <color name="green">#10B981</color>
+    <color name="red">#EF4444</color>
+    <color name="soft_red">#FEE2E2</color>
+
+
+
+</resources>

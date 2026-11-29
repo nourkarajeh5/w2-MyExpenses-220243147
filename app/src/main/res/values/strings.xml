@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">مصروفي</string>
+    <string name="app_subtitle">تتبع ميزانيتك بذكاء</string>
+    <string name="total_prefix">مجموع المصاريف : </string>
+    <string name="hint_category_name">اسم التصنيف</string>
+    <string name="hint_category_budget">الميزانية</string>
+    <string name="btn_add_category">إضافة تصنيف</string>
+    <string name="header_categories_list">التصنيفات</string>
+    <string name="hint_long_press_delete">اضغط مطولاً للحذف</string>
+    <string name="expenses_title_prefix">مصاريف: </string>
+    <string name="hint_expense_desc">الوصف (غداء، قهوة..)</string>
+    <string name="hint_expense_amount">المبلغ</string>
+    <string name="btn_add_expense">إضافة مصروف</string>
+    <string name="error_empty_fields">الرجاء تعبئة جميع الحقول بشكل صحيح</string>
+    <string name="delete_dialog_title">تأكيد الحذف</string>
+    <string name="delete_category_msg">هل أنت متأكد من حذف هذا التصنيف وجميع مصاريفه؟</string>
+    <string name="delete_expense_msg">هل أنت متأكد من حذف هذا المصروف؟</string>
+    <string name="dialog_yes">حذف</string>
+    <string name="dialog_no">إلغاء</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="220dp"
+    android:viewportWidth="400"
+    android:viewportHeight="220">
+
+        <!-- الطبقة الخلفية الفاتحة (الموجة الثالثة البعيدة) -->
+        <path
+            android:fillColor="@color/tint_blue"
+            android:pathData="M0,0 L400,0 L400,185 C300,225 140,165 0,205 Z" />
+
+        <!-- الطبقة الوسطى الشفافة (الموجة الثانية المتداخلة) -->
+        <path
+            android:fillColor="@color/bright_blue"
+            android:fillAlpha="0.65"
+            android:pathData="M0,0 L400,0 L400,195 C260,150 120,220 0,175 Z" />
+
+        <!-- الطبقة الأساسية الغامقة في الأعلى -->
+        <path
+            android:fillColor="@color/queen_blue"
+            android:pathData="M0,0 L400,0 L400,160 C280,195 130,145 0,180 Z" />
+
+
+</vector>

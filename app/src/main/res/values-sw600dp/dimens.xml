@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Sizes -->
+    <dimen name="text_caption">14sp</dimen>
+    <dimen name="text_body_small">15sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_subhead">18sp</dimen>
+    <dimen name="text_title">19sp</dimen>
+    <dimen name="text_header_sub">23sp</dimen>
+    <dimen name="text_header_main">30sp</dimen>
+
+    <!-- Margins & Paddings -->
+    <dimen name="spacing_tiny">6dp</dimen>
+    <dimen name="spacing_small">12dp</dimen>
+    <dimen name="spacing_medium">18dp</dimen>
+    <dimen name="spacing_standard">24dp</dimen>
+    <dimen name="spacing_large">28dp</dimen>
+    <dimen name="spacing_xlarge">34dp</dimen>
+
+    <!-- Heights & Shapes -->
+    <dimen name="header_main_height">220dp</dimen>
+    <dimen name="header_sub_height">115dp</dimen>
+    <dimen name="bottom_waves_height">100dp</dimen>
+    <dimen name="input_field_height">56dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="icon_box_size">50dp</dimen>
+    <dimen name="back_button_size">46dp</dimen>
+    <dimen name="progress_bar_height">8dp</dimen>
+    <dimen name="card_corner_large">25dp</dimen>
+    <dimen name="card_corner_medium">19dp</dimen>
+    <dimen name="card_corner_small">16dp</dimen>
+    <dimen name="card_elevation_high">9dp</dimen>
+    <dimen name="card_elevation_medium">5dp</dimen>
+    <dimen name="card_elevation_low">3dp</dimen>
+</resources>

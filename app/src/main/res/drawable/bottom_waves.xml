@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="90dp"
+    android:viewportWidth="400"
+    android:viewportHeight="90">
+
+
+        <!-- موجة خلفية ناعمة -->
+        <path
+            android:fillColor="@color/tint_blue"
+            android:pathData="M0,45 C130,10 270,70 400,30 L400,90 L0,90 Z" />
+
+        <!-- موجة أمامية زرقاء متدرجة -->
+        <path
+            android:fillColor="@color/bright_blue"
+            android:fillAlpha="0.85"
+            android:pathData="M0,65 C150,85 260,25 400,55 L400,90 L0,90 Z" />
+
+
+</vector>

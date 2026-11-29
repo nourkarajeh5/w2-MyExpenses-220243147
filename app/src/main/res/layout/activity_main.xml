@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_white"
+    tools:context=".MainActivity">
+
+    <View
+        android:id="@+id/topHeaderBg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/header_main_height"
+        android:background="@drawable/header_waves"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xlarge"
+        android:layout_marginRight="@dimen/spacing_xlarge"
+        android:fontFamily="@font/cairo_medium"
+        android:text="@string/app_name"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/text_header_main"
+        android:textStyle="bold"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_tiny"
+        android:alpha="0.85"
+        android:fontFamily="@font/cairo_medium"
+        android:text="@string/app_subtitle"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/text_body_small"
+        app:layout_constraintRight_toRightOf="@id/tvAppName"
+        app:layout_constraintTop_toBottomOf="@id/tvAppName" />
+
+    <TextView
+        android:id="@+id/tvTotalAllExpenses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_large"
+        android:background="@drawable/pill_badge"
+        android:fontFamily="@font/cairo_medium"
+        android:paddingLeft="@dimen/spacing_medium"
+        android:paddingTop="@dimen/spacing_small"
+        android:paddingRight="@dimen/spacing_medium"
+        android:paddingBottom="@dimen/spacing_small"
+        android:text="@string/total_prefix"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tvSubtitle"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvAppName" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardAddCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_large"
+        android:layout_marginTop="@dimen/spacing_medium"
+        android:layout_marginRight="@dimen/spacing_large"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="@dimen/card_corner_large"
+        app:cardElevation="@dimen/card_elevation_medium"
+        app:layout_constraintTop_toBottomOf="@id/topHeaderBg">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/spacing_standard">
+
+            <EditText
+                android:id="@+id/etCategoryName"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/input_field_height"
+                android:layout_marginLeft="@dimen/spacing_small"
+                android:background="@drawable/input_box"
+                android:gravity="right|center_vertical"
+                android:hint="@string/hint_category_name"
+                android:inputType="text"
+                android:paddingLeft="@dimen/spacing_medium"
+                android:paddingRight="@dimen/spacing_medium"
+                android:textColor="@color/title"
+                android:textColorHint="@color/sup"
+                android:textSize="@dimen/text_body"
+                app:layout_constraintHorizontal_weight="1.35"
+                app:layout_constraintLeft_toRightOf="@id/etCategoryBudget"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <EditText
+                android:id="@+id/etCategoryBudget"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/input_field_height"
+                android:background="@drawable/input_box"
+                android:gravity="right|center_vertical"
+                android:hint="@string/hint_category_budget"
+                android:inputType="numberDecimal"
+                android:paddingLeft="@dimen/spacing_medium"
+                android:paddingRight="@dimen/spacing_medium"
+                android:textColor="@color/title"
+                android:textColorHint="@color/sup"
+                android:textSize="@dimen/text_body"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@id/etCategoryName"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddCategory"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:text="@string/btn_add_category"
+                android:textColor="@android:color/white"
+                android:textSize="@dimen/text_subhead"
+                android:textStyle="bold"
+                app:backgroundTint="@color/queen_blue"
+                app:cornerRadius="@dimen/card_corner_small"
+                app:elevation="0dp"
+                app:layout_constraintTop_toBottomOf="@id/etCategoryName" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvListHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_standard"
+        android:layout_marginRight="@dimen/spacing_xlarge"
+        android:fontFamily="@font/cairo_medium"
+        android:text="@string/header_categories_list"
+        android:textColor="@color/title"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardAddCategory" />
+
+    <LinearLayout
+        android:id="@+id/tvDeleteHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/spacing_large"
+        android:background="@drawable/input_box"
+        android:backgroundTint="@color/soft_red"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/spacing_small"
+        android:paddingTop="@dimen/spacing_tiny"
+        android:paddingRight="@dimen/spacing_small"
+        android:paddingBottom="@dimen/spacing_tiny"
+        app:layout_constraintBottom_toBottomOf="@id/tvListHeader"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvListHeader">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/hint_long_press_delete"
+            android:textColor="@color/red"
+            android:textSize="@dimen/text_caption"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginRight="@dimen/spacing_tiny"
+            android:src="@android:drawable/ic_menu_delete"
+            app:tint="@color/red" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCategories"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_small"
+        android:clipToPadding="false"
+        android:paddingLeft="@dimen/spacing_large"
+        android:paddingRight="@dimen/spacing_large"
+        android:paddingBottom="@dimen/spacing_xlarge"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvListHeader"
+        tools:listitem="@layout/item_category" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
