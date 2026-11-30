@@ -10,6 +10,10 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.masrofi.databinding.ItemExpenseBinding;
 
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
+
 public class ExpenseAdapter extends ListAdapter<Expense, ExpenseAdapter.ExpenseViewHolder> {
 
     public interface OnExpenseLongClickListener {
@@ -47,6 +51,9 @@ public class ExpenseAdapter extends ListAdapter<Expense, ExpenseAdapter.ExpenseV
             binding.tvExpenseDesc.setText(expense.getTitle());
             binding.tvExpenseAmount.setText(String.valueOf(expense.getAmount()));
 
+            SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy hh:mm a", Locale.getDefault());
+            binding.tvExpenseDate.setText(sdf.format(new Date(expense.getCreatedAt())));
+
             itemView.setOnLongClickListener(v -> {
                 listener.onExpenseLongClick(expense);
                 return true;
@@ -69,7 +76,8 @@ public class ExpenseAdapter extends ListAdapter<Expense, ExpenseAdapter.ExpenseV
         @Override
         public boolean areContentsTheSame(@NonNull Expense oldItem, @NonNull Expense newItem) {
             return oldItem.getTitle().equals(newItem.getTitle())
-                    && oldItem.getAmount() == newItem.getAmount();
+                    && oldItem.getAmount() == newItem.getAmount()
+                    && oldItem.getCreatedAt() == newItem.getCreatedAt();
         }
     }
 }

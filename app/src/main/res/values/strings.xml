@@ -7,7 +7,7 @@
     <string name="btn_add_category">إضافة تصنيف</string>
     <string name="header_categories_list">التصنيفات</string>
     <string name="hint_long_press_delete">اضغط مطولاً للحذف</string>
-    <string name="expenses_title_prefix">مصاريف: </string>
+    <string name="expenses_title_prefix">مصاريف:  </string>
     <string name="hint_expense_desc">الوصف (غداء، قهوة..)</string>
     <string name="hint_expense_amount">المبلغ</string>
     <string name="btn_add_expense">إضافة مصروف</string>

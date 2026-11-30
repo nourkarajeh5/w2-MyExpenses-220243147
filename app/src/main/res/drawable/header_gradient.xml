@@ -5,7 +5,7 @@
             android:angle="135"
             android:startColor="#1E3A8A"
             android:centerColor="#1D4ED8"
-            android:endColor="#2563EB"
+            android:endColor="@color/queen_blue"
             android:type="linear" />
         <corners
             android:bottomLeftRadius="32dp"

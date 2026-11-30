@@ -50,19 +50,25 @@ public class CategoryAdapter extends ListAdapter<CategoryTotal, CategoryAdapter.
         public void bind(CategoryTotal item, OnCategoryClickListener listener) {
             Context context = itemView.getContext();
             binding.tvCategoryName.setText(item.name);
-            binding.tvCategoryRatio.setText(item.total + " / " + item.budget);
+
+            String totalText = String.valueOf(item.total);
+            String budgetText = " / " + item.budget;
+            String fullText = totalText + budgetText;
+
+            int blueColor = ContextCompat.getColor(context, R.color.queen_blue);
+            int statusColor = (item.total > item.budget)
+                    ? ContextCompat.getColor(context, R.color.red)
+                    : android.graphics.Color.parseColor("#2E7D32");
+
+            android.text.SpannableString spannable = new android.text.SpannableString(fullText);
+            spannable.setSpan(new android.text.style.ForegroundColorSpan(statusColor), 0, totalText.length(), 0);
+            spannable.setSpan(new android.text.style.ForegroundColorSpan(blueColor), totalText.length(), fullText.length(), 0);
+
+            binding.tvCategoryRatio.setText(spannable);
 
             int progress = item.budget > 0 ? (int) ((item.total / item.budget) * 100) : 0;
             binding.pbBudgetProgress.setProgress(Math.min(progress, 100));
-
-            if (item.total > item.budget) {
-                int redColor = ContextCompat.getColor(context, R.color.red);
-                binding.tvCategoryRatio.setTextColor(redColor);
-                binding.pbBudgetProgress.setProgressTintList(ColorStateList.valueOf(redColor));
-            } else {
-                binding.tvCategoryRatio.setTextColor(ContextCompat.getColor(context, R.color.queen_blue));
-                binding.pbBudgetProgress.setProgressTintList(ColorStateList.valueOf(ContextCompat.getColor(context, R.color.bright_blue)));
-            }
+            binding.pbBudgetProgress.setProgressTintList(ColorStateList.valueOf(statusColor));
 
             itemView.setOnClickListener(v -> listener.onCategoryClick(item));
             itemView.setOnLongClickListener(v -> {
@@ -70,6 +76,7 @@ public class CategoryAdapter extends ListAdapter<CategoryTotal, CategoryAdapter.
                 return true;
             });
         }
+
 
         static CategoryViewHolder create(ViewGroup parent) {
             ItemCategoryBinding binding = ItemCategoryBinding.inflate(

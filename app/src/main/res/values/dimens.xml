@@ -12,7 +12,7 @@
         <!-- Margins & Paddings -->
         <dimen name="spacing_tiny">4dp</dimen>
         <dimen name="spacing_small">8dp</dimen>
-        <dimen name="spacing_medium">14dp</dimen>
+        <dimen name="spacing_medium">10dp</dimen>
         <dimen name="spacing_standard">18dp</dimen>
         <dimen name="spacing_large">20dp</dimen>
         <dimen name="spacing_xlarge">24dp</dimen>
@@ -30,6 +30,6 @@
         <dimen name="card_corner_medium">16dp</dimen>
         <dimen name="card_corner_small">14dp</dimen>
         <dimen name="card_elevation_high">8dp</dimen>
-        <dimen name="card_elevation_medium">4dp</dimen>
+        <dimen name="card_elevation_medium">8dp</dimen>
         <dimen name="card_elevation_low">2dp</dimen>
 </resources>

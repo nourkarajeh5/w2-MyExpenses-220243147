@@ -26,7 +26,7 @@ public class ExpensesActivity extends AppCompatActivity {
         categoryId = getIntent().getIntExtra("category_id", -1);
         String categoryName = getIntent().getStringExtra("category_name");
 
-        binding.tvCategoryTitleHeader.setText(getString(R.string.expenses_title_prefix) + categoryName);
+        binding.tvCategoryTitleHeader.setText(getString(R.string.expenses_title_prefix) +" "+ categoryName);
         binding.btnBack.setOnClickListener(v -> finish());
 
         viewModel = new ViewModelProvider(this).get(MyViewModel.class);
