@@ -6,6 +6,11 @@ android {
     namespace 'com.example.masrofi'
     compileSdk 34
 
+    buildFeatures {
+        viewBinding = true
+
+    }
+
     defaultConfig {
         applicationId "com.example.masrofi"
         minSdk 24
